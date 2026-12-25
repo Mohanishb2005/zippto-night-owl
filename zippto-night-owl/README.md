@@ -2,7 +2,7 @@
 
 Should Zippto keep midnight-to-4 AM delivery? Short answer: keep it only with the delivery fee back and fewer night stores in Gurugram and Hyderabad.
 
-- Report: [report/report.pdf](report/report.pdf)
+- Report: [report/night-owl-report.pdf](report/night-owl-report.pdf)
 - CFO memo: [report/cfo_memo.pdf](report/cfo_memo.pdf)
 - Live dashboard: https://zippto-night-owl-pff8t9y6purxwhqyvqzvqm.streamlit.app/
 
