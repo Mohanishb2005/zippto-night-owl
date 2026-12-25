@@ -4,7 +4,7 @@ Should Zippto keep midnight-to-4 AM delivery? Short answer: keep it only with th
 
 - Report: [report/report.pdf](report/report.pdf)
 - CFO memo: [report/cfo_memo.pdf](report/cfo_memo.pdf)
-- Live dashboard: **add your Streamlit link here**
+- Live dashboard: https://zippto-night-owl-pff8t9y6purxwhqyvqzvqm.streamlit.app/
 
 ## Layout
 | Path | What |
